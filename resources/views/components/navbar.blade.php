@@ -1,14 +1,11 @@
-
-
-
 <nav class="bg-white shadow-md">
     <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
 <div>
-        <!-- Logo 
-"D:\Projects\MediConnect\public\images\medicare_logo.png"-->
-         <img src="{{ asset('images/medicare_logo.png') }}"
-         alt="MediConnect Logo"
-         class="w-12 h-12">
+        <!-- Logo -->
+        
+        <img src="{{ asset('images/medicare_logo.png') }}"
+     alt="MediConnect Logo"
+     style="width:60px; height:60px; object-fit:contain;">
         <h1 class="text-2xl font-bold text-blue-700 leading-none">
             MediConnect
         </h1>

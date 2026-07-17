@@ -17,12 +17,13 @@
     @include('components.topbar')
     @include('components.navbar')
     @include('sections.hero')
-    @include('components.footer')
-
-    <!-- Main Content -->
     <main>
         @yield('content')
     </main>
+    @include('components.footer')
+
+    <!-- Main Content -->
+    
 
 
 
