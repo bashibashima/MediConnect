@@ -70,7 +70,10 @@ The project is being developed as part of a structured learning plan to strength
 * Improved homepage layout
 * Added responsive design
 * Organized Blade components
+* 
+## 📸 Homepage Preview
 
+<img src="screenshots/homepage_day3.jpeg" width="900">
 ---
 
 ## 🚀 Installation
@@ -130,7 +133,5 @@ resources/
 ## 👩‍💻 Developer
 
 **Bashima E.K**
+Updating Laravel by building real-world projects.
 
-Learning Laravel by building real-world projects.
-
-GitHub: https://github.com/YOUR_USERNAME
