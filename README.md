@@ -115,7 +115,6 @@ resources/
 
 ## 📸 Screenshots
 
-(Add homepage screenshots here as the project progresses.)
 
 ---
 
